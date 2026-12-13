@@ -11,11 +11,17 @@ Notifications.setNotificationHandler({
 });
 
 export const requestPermissions = async (): Promise<boolean> => {
+try {
   const { status } = await Notifications.requestPermissionsAsync();
   return status === 'granted';
+}
+catch {
+  console.log("Exception: " + exc);   	
+}
 };
 
 export const scheduleMealReminders = async () => {
+try {
   await Notifications.cancelAllScheduledNotificationsAsync();
 
   await Notifications.scheduleNotificationAsync({
@@ -41,8 +47,18 @@ export const scheduleMealReminders = async () => {
       minute: 0,
     },
   });
+}
+catch {
+    console.log("Exception: " + exc);   	
+    }
 };
 
 export const cancelMealReminders = async () => {
+try {
   await Notifications.cancelAllScheduledNotificationsAsync();
+}
+catch {
+  console.log("Exception: " + exc);   	
+}
 };
+
