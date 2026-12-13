@@ -15,6 +15,7 @@
     "@react-navigation/bottom-tabs": "^7.15.5",
     "@react-navigation/elements": "^2.9.10",
     "@react-navigation/native": "^7.1.33",
+    "@expo/vector-icons": "^15.0.2",
     "expo": "~55.0.8",
     "expo-clipboard": "~55.0.9",
     "expo-constants": "~55.0.9",
