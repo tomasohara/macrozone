@@ -51,6 +51,10 @@ npx expo start
 
 Scan the QR code with Expo Go (Android) or the Camera app (iOS) to run on your device.
 
+### Build the App for Android
+
+npx expo prebuild -p android && cd android && ./gradlew assembleRelease
+
 ## Course Steps
 
 The full step-by-step guide with all the code for the crash course is available in the [STEPS.md](STEPS.md) file.
