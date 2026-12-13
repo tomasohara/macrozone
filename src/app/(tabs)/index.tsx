@@ -33,7 +33,8 @@ export default function HomeScreen() {
       <HomeHeader />
       <MacroGrid meals={meals} />
       <CopyButton meals={meals} />
-      {Platform.OS !== 'android' && <ReminderToggle />}
+      {/* {Platform.OS !== 'android' && <ReminderToggle />} */}
+      {(Platform.OS == 'iOS') && <ReminderToggle />}
       <RecentMeals meals={meals} onDelete={loadMeals} />
     </ScrollView>
   );
