@@ -16,6 +16,9 @@
  *   2. extra.eas.projectId from app.json, but only when the owner is unchanged:
  *      a project ID belongs to a single Expo account, and EAS rejects a mismatch.
  *
+ * App version: taken from package.json (the single source; bump it with
+ * `npm version patch|minor|major --no-git-tag-version`), overriding app.json.
+ *
  * Values in app.json starting with "TODO" (e.g., "TODO-EAS-id", "TODO-project-id")
  * are placeholders and treated as unset.
  *
@@ -35,6 +38,7 @@
 /// <reference types="node" />
 import { execSync } from 'child_process';
 import type { ConfigContext, ExpoConfig } from 'expo/config';
+import pkg from './package.json';
 
 const DEBUG = Boolean(process.env.APP_CONFIG_DEBUG);
 
@@ -72,10 +76,14 @@ export default ({ config }: ConfigContext): ExpoConfig => {
   // ## OLD: const baseProjectId = config.extra?.eas?.projectId;
   const baseProjectId = unlessPlaceholder(config.extra?.eas?.projectId);
   const projectId = process.env.EAS_PROJECT_ID || (owner === baseOwner ? baseProjectId : undefined);
+  // Use the package.json version so it only needs to be set in one place
+  const version = pkg.version;
+  if (DEBUG) console.log(`[app.config] version=${version} (app.json: ${config.version})`);
   if (DEBUG) console.log(`[app.config] owner=${owner} (app.json: ${baseOwner}); projectId=${projectId}`);
 
   const result = {
     ...config,
+    version,
     owner,
     extra: { ...config.extra, eas: { ...config.extra?.eas, projectId } },
   } as ExpoConfig;

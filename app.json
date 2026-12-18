@@ -2,7 +2,6 @@
   "expo": {
     "name": "MacroZone",
     "slug": "macrozone",
-    "version": "1.2.3",
     "orientation": "portrait",
     "icon": "./assets/images/macrozone-icon.png",
     "scheme": "macrozone",
