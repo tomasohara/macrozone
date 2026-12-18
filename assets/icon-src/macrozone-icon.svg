@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- MacroZone app icon (master, 1024x1024, full-bleed background).
+     Three overlapping macro circles (carbs, protein, fat) colored to match the food (tan carbs, reddish-brown protein, yellow fat),
+     each with a simple 3D food glyph: sliced bread loaf, steak, butter block.
+     Loosely inspired by a three-circle macronutrient diagram; artwork is original.
+     ## NOTE: created via Claude Code (Opus 5.5) -->
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2a2a4a"/>
+      <stop offset="1" stop-color="#1a1a2e"/>
+    </linearGradient>
+    <path id="bread" d="M -60,70 L -60,-10 C -92,-20 -88,-80 -42,-84 C -24,-102 24,-102 42,-84 C 88,-80 92,-20 60,-10 L 60,70 Z"/>
+    <path id="steak" d="M -102,-8.4 C -106,-46.2 -46,-67.2 6,-64.4 C 64,-61.6 106,-37.8 102,-1.4 C 100,35 58,58.8 4,58.8 C -34,58.8 -56,44.8 -72,32.2 C -92,16.8 -100,7 -102,-8.4 Z"/>
+    <clipPath id="meat"><path d="M -78,-8.4 C -80,-36.4 -36,-50.4 6,-47.6 C 50,-44.8 80,-28 78,-1.4 C 76,25.2 46,42 4,42 C -26,42 -44,32.2 -56,22.4 C -70,11.2 -76,4.2 -78,-8.4 Z"/></clipPath>
+  </defs>
+  <rect width="1024" height="1024" fill="url(#bg)"/>
+
+  <!-- Macro circles: carbs (top-left), protein (top-right), fat (bottom) -->
+  <g id="circles" stroke-width="24">
+    <circle cx="372" cy="392" r="255" fill="#d9a96a" fill-opacity="0.20" stroke="#d9a96a"/>
+    <circle cx="652" cy="392" r="255" fill="#c4553d" fill-opacity="0.20" stroke="#c4553d"/>
+    <circle cx="512" cy="634" r="255" fill="#ffd93d" fill-opacity="0.20" stroke="#ffd93d"/>
+  </g>
+
+  <!-- Food glyphs -->
+  <g id="glyphs" stroke="#1a1a2e" stroke-width="12" stroke-linejoin="round" stroke-linecap="round">
+    <!-- Carbs: 3D sliced loaf of bread (crust extruded back, darker lines = slice cuts) -->
+    <g transform="translate(276,362) scale(0.9)">
+      <!-- extrusion: outlined copies form the silhouette, then unstroked fills -->
+      <use href="#bread" x="45" y="-33" fill="#a86a28"/>
+      <use href="#bread" x="42" y="-30.8" fill="#c98a3d"/>
+      <use href="#bread" x="39" y="-28.6" fill="#c98a3d"/>
+      <use href="#bread" x="36" y="-26.4" fill="#c98a3d"/>
+      <use href="#bread" x="33" y="-24.2" fill="#c98a3d"/>
+      <use href="#bread" x="30" y="-22" fill="#a86a28"/>
+      <use href="#bread" x="27" y="-19.8" fill="#c98a3d"/>
+      <use href="#bread" x="24" y="-17.6" fill="#c98a3d"/>
+      <use href="#bread" x="21" y="-15.4" fill="#c98a3d"/>
+      <use href="#bread" x="18" y="-13.2" fill="#c98a3d"/>
+      <use href="#bread" x="15" y="-11" fill="#a86a28"/>
+      <use href="#bread" x="12" y="-8.8" fill="#c98a3d"/>
+      <use href="#bread" x="9" y="-6.6" fill="#c98a3d"/>
+      <use href="#bread" x="6" y="-4.4" fill="#c98a3d"/>
+      <use href="#bread" x="3" y="-2.2" fill="#c98a3d"/>
+      <use href="#bread" x="45" y="-33" fill="#a86a28" stroke="none"/>
+      <use href="#bread" x="42" y="-30.8" fill="#c98a3d" stroke="none"/>
+      <use href="#bread" x="39" y="-28.6" fill="#c98a3d" stroke="none"/>
+      <use href="#bread" x="36" y="-26.4" fill="#c98a3d" stroke="none"/>
+      <use href="#bread" x="33" y="-24.2" fill="#c98a3d" stroke="none"/>
+      <use href="#bread" x="30" y="-22" fill="#a86a28" stroke="none"/>
+      <use href="#bread" x="27" y="-19.8" fill="#c98a3d" stroke="none"/>
+      <use href="#bread" x="24" y="-17.6" fill="#c98a3d" stroke="none"/>
+      <use href="#bread" x="21" y="-15.4" fill="#c98a3d" stroke="none"/>
+      <use href="#bread" x="18" y="-13.2" fill="#c98a3d" stroke="none"/>
+      <use href="#bread" x="15" y="-11" fill="#a86a28" stroke="none"/>
+      <use href="#bread" x="12" y="-8.8" fill="#c98a3d" stroke="none"/>
+      <use href="#bread" x="9" y="-6.6" fill="#c98a3d" stroke="none"/>
+      <use href="#bread" x="6" y="-4.4" fill="#c98a3d" stroke="none"/>
+      <use href="#bread" x="3" y="-2.2" fill="#c98a3d" stroke="none"/>
+      <use href="#bread" fill="#e0a458"/>
+      <path d="M -46,58 L -46,-20 C -70,-28 -66,-68 -34,-70 C -18,-86 18,-86 34,-70 C 66,-68 70,-28 46,-20 L 46,58 Z" fill="#f8dfa8" stroke="none"/>
+      <g fill="#e8c27e" stroke="none">
+        <circle cx="-18" cy="-36" r="5"/><circle cx="14" cy="-10" r="4"/><circle cx="-10" cy="22" r="4"/><circle cx="22" cy="34" r="5"/>
+      </g>
+    </g>
+    <!-- Protein: 3D steak (thickness below, fat rim and grill marks on top) -->
+    <g transform="translate(726,334) rotate(-8) scale(0.96)">
+      <!-- extrusion: outlined copies form the silhouette, then unstroked fills -->
+      <use href="#steak" x="0" y="30" fill="#9c4a32"/>
+      <use href="#steak" x="0" y="27" fill="#9c4a32"/>
+      <use href="#steak" x="0" y="24" fill="#9c4a32"/>
+      <use href="#steak" x="0" y="21" fill="#9c4a32"/>
+      <use href="#steak" x="0" y="18" fill="#9c4a32"/>
+      <use href="#steak" x="0" y="15" fill="#9c4a32"/>
+      <use href="#steak" x="0" y="12" fill="#9c4a32"/>
+      <use href="#steak" x="0" y="9" fill="#9c4a32"/>
+      <use href="#steak" x="0" y="6" fill="#9c4a32"/>
+      <use href="#steak" x="0" y="3" fill="#9c4a32"/>
+      <use href="#steak" x="0" y="30" fill="#9c4a32" stroke="none"/>
+      <use href="#steak" x="0" y="27" fill="#9c4a32" stroke="none"/>
+      <use href="#steak" x="0" y="24" fill="#9c4a32" stroke="none"/>
+      <use href="#steak" x="0" y="21" fill="#9c4a32" stroke="none"/>
+      <use href="#steak" x="0" y="18" fill="#9c4a32" stroke="none"/>
+      <use href="#steak" x="0" y="15" fill="#9c4a32" stroke="none"/>
+      <use href="#steak" x="0" y="12" fill="#9c4a32" stroke="none"/>
+      <use href="#steak" x="0" y="9" fill="#9c4a32" stroke="none"/>
+      <use href="#steak" x="0" y="6" fill="#9c4a32" stroke="none"/>
+      <use href="#steak" x="0" y="3" fill="#9c4a32" stroke="none"/>
+      <use href="#steak" fill="#f4dcc6"/>
+      <path d="M -78,-8.4 C -80,-36.4 -36,-50.4 6,-47.6 C 50,-44.8 80,-28 78,-1.4 C 76,25.2 46,42 4,42 C -26,42 -44,32.2 -56,22.4 C -70,11.2 -76,4.2 -78,-8.4 Z" fill="#c0503c" stroke="none"/>
+      <g clip-path="url(#meat)" stroke="#6e2418" stroke-width="12">
+        <line x1="-90" y1="-6" x2="-30" y2="-66"/>
+        <line x1="-50" y1="34" x2="30" y2="-46"/>
+        <line x1="-4" y1="46" x2="76" y2="-34"/>
+      </g>
+    </g>
+    <!-- Fat: 3D butter block on a dish -->
+    <g transform="translate(512,752) scale(1.05)">
+      <ellipse cx="0" cy="50" rx="112" ry="38" fill="#e8eef2"/>
+      <path d="M -80,-12 L 0,28 L 0,72 L -80,32 Z" fill="#f2c94c"/>
+      <path d="M 80,-12 L 0,28 L 0,72 L 80,32 Z" fill="#d9a82a"/>
+      <path d="M 0,-52 L 80,-12 L 0,28 L -80,-12 Z" fill="#fff0a6"/>
+    </g>
+  </g>
+</svg>
