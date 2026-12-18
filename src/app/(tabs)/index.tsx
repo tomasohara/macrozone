@@ -35,7 +35,10 @@ export default function HomeScreen() {
       <CopyButton meals={meals} />
       {/* {Platform.OS !== 'android' && <ReminderToggle />} */}
       {/* BAD: (Platform.OS == 'iOS') && <ReminderToggle />*/}
-      {(Platform.OS == 'ios') && <ReminderToggle />}
+      {/* ## OLD: {(Platform.OS == 'ios') && <ReminderToggle />} */}
+      {/* Reminders use local notifications, which work on iOS and Android (dev/release builds) but not web */}
+      {/* ## NOTE: change facilitated by Claude Code (Opus 5.5) */}
+      {(Platform.OS !== 'web') && <ReminderToggle />}
       <RecentMeals meals={meals} onDelete={loadMeals} />
     </ScrollView>
   );

@@ -15,13 +15,15 @@ A macro tracking app built with React Native and Expo as part of the [React Nati
 - View all meals or recent meals on the home screen
 - Share and copy meal data
 - Haptic feedback for interactions
-- Daily reminder notifications (iOS)
+<!-- ## OLD: - Daily reminder notifications (iOS) -->
+- Daily reminder notifications (iOS and Android)
 - Data persistence with AsyncStorage
 - Tab-based navigation with a modern UI
 
 ## Tech Stack
 
-- [React Native](https://reactnative.dev/) with [Expo](https://expo.dev/) (SDK 55)
+<!-- ## OLD: - [React Native](https://reactnative.dev/) with [Expo](https://expo.dev/) (SDK 55) -->
+- [React Native](https://reactnative.dev/) with [Expo](https://expo.dev/) (SDK 58)
 - [Expo Router](https://docs.expo.dev/router/introduction/) (file-based routing)
 - [AsyncStorage](https://react-native-async-storage.github.io/async-storage/) for local data persistence
 - [Expo Notifications](https://docs.expo.dev/versions/latest/sdk/notifications/) for reminders
@@ -32,8 +34,16 @@ A macro tracking app built with React Native and Expo as part of the [React Nati
 
 ### Prerequisites
 
-- [Node.js](https://nodejs.org/) (LTS)
+<!-- ## OLD: - [Node.js](https://nodejs.org/) (LTS) -->
+- [Node.js](https://nodejs.org/) 22.13 or later (LTS; see `engines` in `package.json`)
 - [Expo Go](https://expo.dev/go) app on your phone, or an Android/iOS emulator
+
+<!-- ## NOTE: macOS section added via Claude Code (Opus 5.5) -->
+#### macOS (for iOS builds)
+
+- [Xcode](https://apps.apple.com/app/xcode/id497799835) with its command-line tools selected (`xcode-select -p` should print the Xcode path)
+- [CocoaPods](https://cocoapods.org/) 1.15.2 or later (`brew install cocoapods`); without it, `npx expo prebuild` and `npx expo run:ios` can stall
+- Run `npx expo-doctor` to confirm the native tooling is detected
 
 ### Installation
 
